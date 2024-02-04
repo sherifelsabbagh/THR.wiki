@@ -1,1 +1,0 @@
-Here we write an intro about the project.
